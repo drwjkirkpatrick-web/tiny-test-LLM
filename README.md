@@ -1,0 +1,80 @@
+# tiny-test-LLM
+
+**Test name: `TTL-CLK-001`** — a local-LLM benchmark for the Jetson Orin Nano 8GB
+zoos: every working model on this machine writes the *same* iterative Python
+program, and the results are scored automatically.
+
+## The task
+
+Each model gets one identical prompt (`prompt_clock.txt`): build an **iterative
+Python 3 program** (`clock.py`, stdlib only) that renders a **12-hour circular
+analog clock** in the terminal as ASCII art, with **hour, minute, and second
+hands** at the correct 12-hour-convention angles, redrawing once per simulated
+second through a full 12-hour cycle (43,200 ticks), with `--time "HH:MM:SS"`
+and `--ticks N` CLI flags. The official test name is given in the prompt and
+must be embedded as `TEST_NAME = "TTL-CLK-001"` (models never invent one).
+
+Models may use the bundled **Serena MCP tools** (create_text_file, read_file,
+replace_content, list_dir, search_for_pattern, get_symbols_overview,
+find_symbol) to write and verify the file — or ignore them and answer in
+plain text, which the bridge salvages from the chat content.
+
+## Scoring (`grader.py`, 0–10)
+
+| Component | Pts | What it checks |
+|---|---|---|
+| compiles | 1.0 | `py_compile` clean |
+| executes | 2.0 | three deterministic runs (`11:59:50`×15, `10:08:42`×3, `12:59:55`×10) render frames without crashing |
+| animates | 1.0 | ≥2 distinct frames within one run |
+| 12-hour behaviour | 2.0 | survives the 12:59:55 → 1:00:04 wrap; hour resets |
+| structure | 2.0 | TEST_NAME constant, 3 named hands, distinct lengths, ring + 12 marks in frame, spec flags honored |
+| code quality | 1.0 | functions, docstring, ≤300 lines, stdlib-only imports |
+| test name | 1.0 | `TEST_NAME == "TTL-CLK-001"` |
+
+Speed comes from llama-server `print_timing` lines (completion tokens / gen
+wall time, prefill included — same definition as the zoo CSVs).
+
+## Model selection & sizing (`build_manifest.py`)
+
+Candidates come from the machine's zoos: the 67-file `load_verify.log`
+(59 load-OK) plus models that completed the zoo 12-prompt suite. Excluded:
+mmproj projectors, embedding models, chess fine-tunes, and the custom
+clef/decider/botpsy experiment models. Context is sized per model from the
+real KV-geometry table (jetson-llm-launch skill): weights ≥4 GB get q4_0 KV +
+a "lite" tool set; otherwise f16 KV with `ctx = (4.3 GB − weights) / KV-per-token`,
+capped at 24576 and each model's native window. `max_tokens = ctx − 1024` —
+just under what the RAM allows. Sampling is the zoo suite standard:
+temp 0.3, top-k 40, top-p 0.9, repeat penalty 1.1.
+
+## Running
+
+```bash
+/usr/bin/python3.10 build_manifest.py          # rediscover models -> manifest.json
+/usr/bin/python3.10 run_sweep.py               # full sweep (resumable)
+/usr/bin/python3.10 run_sweep.py --models gemma2-2b,qwen2.5-3b --wall 600
+/usr/bin/python3.10 run_sweep.py --leaderboard-only
+```
+
+Per model: `systemd-run --user --scope` launches `llama-server` (escapes the
+Hermes worker memcg), the Serena agent bridge runs (≤10 turns, wall-capped),
+`grader.py` scores the artifact, and one JSON lands in `results/` plus a line
+in `metrics.jsonl`. Servers are killed and memory is allowed to settle
+between models.
+
+## Files
+
+- `prompt_clock.txt` — the verbatim task prompt (test name included)
+- `system_prompt.txt` — agent persona
+- `agent_bridge.py` — Serena agent bridge (tool allowlist, tools-unsupported
+  retry, wall-clock guard, partial-output salvage, per-turn usage records)
+- `grader.py` — the 0–10 quality scorer
+- `build_manifest.py` — zoo discovery + per-model context sizing
+- `run_sweep.py` — resumable sweep driver + leaderboard builder
+- `manifest.json` — the working-model list with per-model serving config
+- `results/*.json`, `metrics.jsonl` — one record per model
+- `runs/<model>/` — artifacts: `clock.py`, `agent_log.json`, `grade.json`,
+  `bridge_result.json`, `server.log`
+- `leaderboard.md` — generated final ranking
+
+Bridge needs the `serena-bridge` venv (`~/.venvs/serena-bridge`) — mcp, httpx,
+pyyaml — plus Serena 2.x (`~/.local/bin/serena`) and llama.cpp v1.1.1-dev.
