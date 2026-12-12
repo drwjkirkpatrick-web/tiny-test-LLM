@@ -70,10 +70,13 @@ between models.
 - `grader.py` — the 0–10 quality scorer
 - `build_manifest.py` — zoo discovery + per-model context sizing
 - `run_sweep.py` — resumable sweep driver + leaderboard builder
+- `fixup_timings.py` — post-sweep tok/s recompute from bridge API timings
+  (rebuilds `results/*.json` and `leaderboard.md`; immune to server-log
+  buffer flush loss)
 - `manifest.json` — the working-model list with per-model serving config
 - `results/*.json`, `metrics.jsonl` — one record per model
 - `runs/<model>/` — artifacts: `clock.py`, `agent_log.json`, `grade.json`,
-  `bridge_result.json`, `server.log`
+  `bridge_result.json`, `server.log` (kept local; `runs/` is gitignored)
 - `leaderboard.md` — generated final ranking
 
 ## Results (2026-12-12 sweep)
