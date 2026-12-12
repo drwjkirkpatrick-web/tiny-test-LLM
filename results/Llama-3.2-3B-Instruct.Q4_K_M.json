@@ -1,0 +1,30 @@
+{
+  "model": "Llama-3.2-3B-Instruct.Q4_K_M",
+  "file": "/home/walker/models/new-zoo/Llama-3.2-3B-Instruct.Q4_K_M.gguf",
+  "file_gb": 2.02,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "llama3",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:24:39",
+  "bridge_elapsed": 28.1,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 501,
+  "score": 0.0,
+  "components": {
+    "compiles": 0.0
+  },
+  "grade_notes": [
+    "compile failed:   File \"/home/walker/projects/tiny-test-LLM/runs/Llama-3.2-3B-Instruct.Q4_K_M/clock.py\", line 3\n    int main() {\n        ^^^^\nSyntaxError: invalid syntax\n"
+  ],
+  "tok_s_prompt": 36.72,
+  "prompt_tokens": 4,
+  "tok_s_gen": 23.49,
+  "gen_tokens": 501
+}

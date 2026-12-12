@@ -1,0 +1,13 @@
+{
+  "model": "Nanbeige4.2-3B-Q4_K_M",
+  "file": "/home/walker/models/new-zoo/Nanbeige4.2-3B-Q4_K_M.gguf",
+  "file_gb": 2.57,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "load_failed",
+  "timestamp": "2026-12-11 23:26:47",
+  "load_log_tail": "uf'\n0.04.244.637 E cmn  common_init_: failed to create context with model '/home/walker/models/new-zoo/Nanbeige4.2-3B-Q4_K_M.gguf'\n0.04.244.647 E srv    load_model: failed to create_context with model '/home/walker/models/new-zoo/Nanbeige4.2-3B-Q4_K_M.gguf'\n0.04.244.688 I srv    operator(): operator(): cleaning up before exit...\n0.04.245.306 E srv  server_run_i: exiting due to model loading error\n"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "lfm2.5-2.6b",
+  "file": "/home/walker/models/new-zoo/lfm2.5-2.6b.gguf",
+  "file_gb": 1.67,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "chatml",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:18:06",
+  "bridge_elapsed": 196.2,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 5249,
+  "score": 6.3,
+  "components": {
+    "compiles": 1.0,
+    "executes": 2.0,
+    "animates": 0.0,
+    "wrap_12h": 1.0,
+    "structure": 1.5,
+    "quality": 0.8
+  },
+  "grade_notes": [
+    "wrap run produced no parseable HH:MM:SS frames",
+    "hour marks detected in frame: 0"
+  ],
+  "tok_s_prompt": 740.22,
+  "prompt_tokens": 802,
+  "tok_s_gen": 27.78,
+  "gen_tokens": 5249
+}

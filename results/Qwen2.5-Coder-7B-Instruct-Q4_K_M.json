@@ -1,0 +1,28 @@
+{
+  "model": "Qwen2.5-Coder-7B-Instruct-Q4_K_M",
+  "file": "/home/walker/models/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf",
+  "file_gb": 4.68,
+  "ctx": 2048,
+  "max_tokens": 1024,
+  "kv_mode": "q4_0",
+  "template": "-",
+  "lite_tools": true,
+  "status": "ok",
+  "timestamp": "2026-12-11 22:01:02",
+  "bridge_elapsed": 12.2,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 22,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 364.0,
+  "prompt_tokens": 1309,
+  "tok_s_gen": 11.27,
+  "gen_tokens": 22
+}

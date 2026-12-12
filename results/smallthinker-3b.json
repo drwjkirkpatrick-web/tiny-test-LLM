@@ -1,0 +1,36 @@
+{
+  "model": "smallthinker-3b",
+  "file": "/home/walker/models/new-zoo/smallthinker-3b.gguf",
+  "file_gb": 2.1,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "chatml",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 22:28:49",
+  "bridge_elapsed": 62.2,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 1258,
+  "score": 7.55,
+  "components": {
+    "compiles": 1.0,
+    "executes": 2.0,
+    "animates": 1.0,
+    "wrap_12h": 1.0,
+    "structure": 1.75,
+    "quality": 0.8
+  },
+  "grade_notes": [
+    "wrap times parsed (12, 59, 55)..(12, 8, 56) (expected end ~1:00:04)",
+    "hour marks detected in frame: 1"
+  ],
+  "tok_s_prompt": 737.05,
+  "prompt_tokens": 796,
+  "tok_s_gen": 23.11,
+  "gen_tokens": 1258
+}

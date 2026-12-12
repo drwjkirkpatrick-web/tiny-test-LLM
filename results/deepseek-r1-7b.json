@@ -1,0 +1,30 @@
+{
+  "model": "deepseek-r1-7b",
+  "file": "/home/walker/models/new-zoo/deepseek-r1-7b.gguf",
+  "file_gb": 3.02,
+  "ctx": 16384,
+  "max_tokens": 15360,
+  "kv_mode": "f16",
+  "template": "chatml",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 20:14:04",
+  "bridge_elapsed": 105.4,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 1345,
+  "score": 0.0,
+  "components": {
+    "compiles": 0.0
+  },
+  "grade_notes": [
+    "compile failed: Sorry: IndentationError: expected an indented block after function definition on line 41 (clock.py, line 44)"
+  ],
+  "tok_s_prompt": 262.95,
+  "prompt_tokens": 822,
+  "tok_s_gen": 13.96,
+  "gen_tokens": 1345
+}

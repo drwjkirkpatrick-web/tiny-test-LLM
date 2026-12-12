@@ -1,0 +1,37 @@
+{
+  "model": "VibeThinker-3B.Q4_K_M",
+  "file": "/home/walker/models/new-zoo/VibeThinker-3B.Q4_K_M.gguf",
+  "file_gb": 1.93,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 23:08:36",
+  "bridge_elapsed": 131.0,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 2640,
+  "score": 1.4,
+  "components": {
+    "compiles": 1.0,
+    "executes": 0.0,
+    "animates": 0.0,
+    "wrap_12h": 0.0,
+    "structure": 0.0,
+    "quality": 0.4
+  },
+  "grade_notes": [
+    "only 0/3 invocations clean",
+    "TEST_NAME constant missing",
+    "hand names found: 0/3"
+  ],
+  "tok_s_prompt": 767.85,
+  "prompt_tokens": 3796,
+  "tok_s_gen": 22.15,
+  "gen_tokens": 2640
+}

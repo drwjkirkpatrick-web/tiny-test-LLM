@@ -1,0 +1,26 @@
+{
+  "model": "orca-mini-3b",
+  "file": "/home/walker/models/bench-gguf/orca-mini-3b.gguf",
+  "file_gb": 1.98,
+  "ctx": 4096,
+  "max_tokens": 3072,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": true,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:53:15",
+  "bridge_elapsed": 13.5,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 1,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 142.34,
+  "prompt_tokens": 961
+}

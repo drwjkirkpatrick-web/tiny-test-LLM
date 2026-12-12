@@ -1,0 +1,30 @@
+{
+  "model": "DeepSeek-R1-Distill-Llama-8B-Q2_K",
+  "file": "/home/walker/models/deepseek/DeepSeek-R1-Distill-Llama-8B-Q2_K.gguf",
+  "file_gb": 3.18,
+  "ctx": 16384,
+  "max_tokens": 15360,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 20:16:36",
+  "bridge_elapsed": 70.8,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 948,
+  "score": 0.0,
+  "components": {
+    "compiles": 0.0
+  },
+  "grade_notes": [
+    "compile failed:   File \"/home/walker/projects/tiny-test-LLM/runs/DeepSeek-R1-Distill-Llama-8B-Q2_K/clock.py\", line 43\n    clock.append(clock Face)\n                 ^^^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you "
+  ],
+  "tok_s_prompt": 244.12,
+  "prompt_tokens": 774,
+  "tok_s_gen": 15.41,
+  "gen_tokens": 948
+}

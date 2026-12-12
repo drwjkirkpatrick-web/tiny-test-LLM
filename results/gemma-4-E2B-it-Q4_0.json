@@ -1,0 +1,30 @@
+{
+  "model": "gemma-4-E2B-it-Q4_0",
+  "file": "/home/walker/models/bench-gguf/gemma-4-E2B-it-Q4_0.gguf",
+  "file_gb": 2.84,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 20:20:03",
+  "bridge_elapsed": 615.0,
+  "turns": 10,
+  "tool_calls": 10,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 16214,
+  "score": 0.0,
+  "components": {
+    "compiles": 0.0
+  },
+  "grade_notes": [
+    "compile failed:   File \"/home/walker/projects/tiny-test-LLM/runs/gemma-4-E2B-it-Q4_0/clock.py\", line 19\n    \"\"\"Parses command line arguments for start time and tick count.\"\"\"\n       ^^^^^^\nSyntaxError: invalid syntax"
+  ],
+  "tok_s_prompt": 1753.99,
+  "prompt_tokens": 10831,
+  "tok_s_gen": 26.98,
+  "gen_tokens": 16214
+}

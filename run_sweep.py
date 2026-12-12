@@ -104,8 +104,10 @@ def launch_server(m: dict, run_dir: Path, kv_mode: str, log_path: Path) -> subpr
            "-ngl", "999", "-c", str(m["ctx"]), "-fa", "on",
            "-np", "1", "-t", "6", "-b", "512", "-ub", "512",
            "--jinja", "--no-webui"]
-    if m.get("template") and m["template"] != "-":
-        cmd += ["--chat-template", m["template"]]
+    # NOTE: no --chat-template. Validated 2026-12-11: explicit template names
+    # (gemma/llama3/phi3/...) combined with --jinja render an EMPTY prompt in
+    # llama-server v1.1.1 (prompt_n=3-4) — the model never sees the task.
+    # Embedded GGUF templates render correctly for every arch tested.
     if kv_mode == "q4_0":
         cmd += ["-ctk", "q4_0", "-ctv", "q4_0"]
     logf = open(log_path, "w")
@@ -263,6 +265,12 @@ def test_model(m: dict, manifest: dict, results_dir: Path, wall_s: int) -> dict:
     rec["salvaged"] = bres.get("salvaged", False)
     rec["timed_out"] = bres.get("timed_out", False) or rec.get("bridge_killed", False)
     rec["completion_tokens"] = bres.get("completion_tokens", 0)
+    # empty-prompt guard: explicit-template renders collapsed to ~3 tokens in
+    # llama-server v1.1.1; flag it instead of silently scoring 0
+    _pn = sum(t.get("prompt_n") or 0 for t in (bres.get("timings") or []))
+    if _pn and _pn < 150:
+        rec["status"] = "empty_prompt"
+        rec["prompt_n_seen"] = _pn
     if rec["turns"] == 0 and rec["completion_tokens"] == 0 and not (run_dir / "clock.py").exists():
         rec["status"] = "bridge_error"
 

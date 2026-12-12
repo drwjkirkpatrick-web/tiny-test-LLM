@@ -1,0 +1,37 @@
+{
+  "model": "LFM2.5-VL-3B-Q4_K_M",
+  "file": "/home/walker/models/new-zoo/LFM2.5-VL-3B-Q4_K_M.gguf",
+  "file_gb": 1.67,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:22:34",
+  "bridge_elapsed": 29.5,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 532,
+  "score": 2.5,
+  "components": {
+    "compiles": 1.0,
+    "executes": 0.0,
+    "animates": 0.0,
+    "wrap_12h": 0.0,
+    "structure": 0.5,
+    "quality": 1.0
+  },
+  "grade_notes": [
+    "4 non-ASCII chars in source",
+    "only 0/3 invocations clean",
+    "TEST_NAME constant missing"
+  ],
+  "tok_s_prompt": 908.62,
+  "prompt_tokens": 3744,
+  "tok_s_gen": 27.67,
+  "gen_tokens": 532
+}

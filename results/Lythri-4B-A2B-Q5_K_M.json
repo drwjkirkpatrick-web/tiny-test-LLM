@@ -1,0 +1,36 @@
+{
+  "model": "Lythri-4B-A2B-Q5_K_M",
+  "file": "/home/walker/models/new-zoo/Lythri-4B-A2B-Q5_K_M.gguf",
+  "file_gb": 3.62,
+  "ctx": 8192,
+  "max_tokens": 7168,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:29:12",
+  "bridge_elapsed": 85.6,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 1617,
+  "score": 2.8,
+  "components": {
+    "compiles": 1.0,
+    "executes": 0.0,
+    "animates": 0.0,
+    "wrap_12h": 0.0,
+    "structure": 1.0,
+    "quality": 0.8
+  },
+  "grade_notes": [
+    "only 0/3 invocations clean",
+    "hour marks detected in frame: 0"
+  ],
+  "tok_s_prompt": 1885.37,
+  "prompt_tokens": 3286,
+  "tok_s_gen": 20.9,
+  "gen_tokens": 1617
+}

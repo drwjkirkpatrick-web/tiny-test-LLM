@@ -1,0 +1,38 @@
+{
+  "model": "gemma3-1b",
+  "file": "/home/walker/models/bench-gguf/gemma3-1b.gguf",
+  "file_gb": 0.82,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "gemma",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 20:53:24",
+  "bridge_elapsed": 19.4,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 490,
+  "score": 4.4,
+  "components": {
+    "compiles": 1.0,
+    "executes": 2.0,
+    "animates": 0.0,
+    "wrap_12h": 1.0,
+    "structure": 0.0,
+    "quality": 0.4
+  },
+  "grade_notes": [
+    "wrap run produced no parseable HH:MM:SS frames",
+    "TEST_NAME constant missing",
+    "hand names found: 0/3",
+    "hour marks detected in frame: 0"
+  ],
+  "tok_s_prompt": 37.01,
+  "prompt_tokens": 3,
+  "tok_s_gen": 36.67,
+  "gen_tokens": 490
+}

@@ -1,0 +1,13 @@
+{
+  "model": "Qwen3-VL-4B-Instruct-Q4_K_M",
+  "file": "/home/walker/models/new-zoo/Qwen3-VL-4B-Instruct-Q4_K_M.gguf",
+  "file_gb": 2.5,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "load_failed",
+  "timestamp": "2026-12-11 23:28:21",
+  "load_log_tail": ".118 E cmn  common_init_: failed to create context with model '/home/walker/models/new-zoo/Qwen3-VL-4B-Instruct-Q4_K_M.gguf'\n0.04.968.128 E srv    load_model: failed to create_context with model '/home/walker/models/new-zoo/Qwen3-VL-4B-Instruct-Q4_K_M.gguf'\n0.04.968.171 I srv    operator(): operator(): cleaning up before exit...\n0.04.969.228 E srv  server_run_i: exiting due to model loading error\n"
+}

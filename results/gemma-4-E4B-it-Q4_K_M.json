@@ -1,0 +1,28 @@
+{
+  "model": "gemma-4-E4B-it-Q4_K_M",
+  "file": "/home/walker/models/gemma-4-E4B-it-Q4_K_M.gguf",
+  "file_gb": 4.98,
+  "ctx": 2048,
+  "max_tokens": 1024,
+  "kv_mode": "q4_0",
+  "template": "-",
+  "lite_tools": true,
+  "status": "ok",
+  "timestamp": "2026-12-11 20:31:05",
+  "bridge_elapsed": 203.0,
+  "turns": 4,
+  "tool_calls": 2,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 2531,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 456.89,
+  "prompt_tokens": 1238,
+  "tok_s_gen": 13.07,
+  "gen_tokens": 2531
+}

@@ -1,0 +1,30 @@
+{
+  "model": "llama3.2-3b-bench",
+  "file": "/home/walker/models/new-zoo/llama3.2-3b-bench.gguf",
+  "file_gb": 2.02,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "llama3",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:27:51",
+  "bridge_elapsed": 33.4,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 622,
+  "score": 0.0,
+  "components": {
+    "compiles": 0.0
+  },
+  "grade_notes": [
+    "compile failed:   File \"/home/walker/projects/tiny-test-LLM/runs/llama3.2-3b-bench/clock.py\", line 3\n    When committing changes to this repository, please follow these guidelines:\n         ^^^^^^^^^^\nSyntaxError: in"
+  ],
+  "tok_s_prompt": 38.52,
+  "prompt_tokens": 4,
+  "tok_s_gen": 23.25,
+  "gen_tokens": 622
+}

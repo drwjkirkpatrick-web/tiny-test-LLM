@@ -1,0 +1,28 @@
+{
+  "model": "gemma2-2b",
+  "file": "/home/walker/models/bench-gguf/gemma2-2b.gguf",
+  "file_gb": 1.63,
+  "ctx": 8192,
+  "max_tokens": 7168,
+  "kv_mode": "f16",
+  "template": "gemma",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 20:52:29",
+  "bridge_elapsed": 10.9,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 117,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 32.85,
+  "prompt_tokens": 3,
+  "tok_s_gen": 24.32,
+  "gen_tokens": 117
+}

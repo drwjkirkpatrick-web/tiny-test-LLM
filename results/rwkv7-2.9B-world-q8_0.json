@@ -1,0 +1,28 @@
+{
+  "model": "rwkv7-2.9B-world-q8_0",
+  "file": "/home/walker/models/new-zoo/rwkv7-2.9B-world-q8_0.gguf",
+  "file_gb": 3.26,
+  "ctx": 8192,
+  "max_tokens": 7168,
+  "kv_mode": "f16",
+  "template": "chatml",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 22:26:57",
+  "bridge_elapsed": 9.9,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 20,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 422.58,
+  "prompt_tokens": 867,
+  "tok_s_gen": 18.37,
+  "gen_tokens": 20
+}

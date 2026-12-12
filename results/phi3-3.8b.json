@@ -1,0 +1,30 @@
+{
+  "model": "phi3-3.8b",
+  "file": "/home/walker/models/bench-gguf/phi3-3.8b.gguf",
+  "file_gb": 2.18,
+  "ctx": 4096,
+  "max_tokens": 3072,
+  "kv_mode": "f16",
+  "template": "phi3",
+  "lite_tools": true,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:55:00",
+  "bridge_elapsed": 19.6,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 377,
+  "score": 0.0,
+  "components": {
+    "compiles": 0.0
+  },
+  "grade_notes": [
+    "compile failed:   File \"/home/walker/projects/tiny-test-LLM/runs/phi3-3.8b/clock.py\", line 3\n    Please note this is a simple brute-force approach for small fields like GF(7). For larger finite fields or more complex"
+  ],
+  "tok_s_prompt": 31.43,
+  "prompt_tokens": 3,
+  "tok_s_gen": 29.34,
+  "gen_tokens": 377
+}

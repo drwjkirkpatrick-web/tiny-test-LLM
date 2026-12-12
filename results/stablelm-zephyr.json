@@ -1,0 +1,35 @@
+{
+  "model": "stablelm-zephyr",
+  "file": "/home/walker/models/bench-gguf/stablelm-zephyr.gguf",
+  "file_gb": 1.61,
+  "ctx": 4096,
+  "max_tokens": 3072,
+  "kv_mode": "f16",
+  "template": "chatml",
+  "lite_tools": true,
+  "status": "ok",
+  "timestamp": "2026-12-11 22:56:52",
+  "bridge_elapsed": 40.2,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 769,
+  "score": 2.8,
+  "components": {
+    "compiles": 1.0,
+    "executes": 0.0,
+    "animates": 0.0,
+    "wrap_12h": 0.0,
+    "structure": 1.0,
+    "quality": 0.8
+  },
+  "grade_notes": [
+    "only 0/3 invocations clean"
+  ],
+  "tok_s_prompt": 767.37,
+  "prompt_tokens": 921,
+  "tok_s_gen": 23.81,
+  "gen_tokens": 769
+}

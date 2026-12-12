@@ -1,0 +1,28 @@
+{
+  "model": "Llama-3.2-1B-Instruct.Q4_K_M",
+  "file": "/home/walker/models/new-zoo/Llama-3.2-1B-Instruct.Q4_K_M.gguf",
+  "file_gb": 0.81,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "llama3",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:23:49",
+  "bridge_elapsed": 8.8,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 112,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 59.95,
+  "prompt_tokens": 4,
+  "tok_s_gen": 43.61,
+  "gen_tokens": 112
+}

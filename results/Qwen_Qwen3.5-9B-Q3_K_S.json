@@ -1,0 +1,28 @@
+{
+  "model": "Qwen_Qwen3.5-9B-Q3_K_S",
+  "file": "/home/walker/models/Qwen_Qwen3.5-9B-Q3_K_S.gguf",
+  "file_gb": 4.93,
+  "ctx": 2048,
+  "max_tokens": 1024,
+  "kv_mode": "q4_0",
+  "template": "-",
+  "lite_tools": true,
+  "status": "ok",
+  "timestamp": "2026-12-11 22:24:06",
+  "bridge_elapsed": 119.0,
+  "turns": 3,
+  "tool_calls": 1,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 1181,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 224.19,
+  "prompt_tokens": 1464,
+  "tok_s_gen": 11.19,
+  "gen_tokens": 1181
+}

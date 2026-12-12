@@ -1,0 +1,13 @@
+{
+  "model": "Phi-4-mini-instruct.Q4_K_M",
+  "file": "/home/walker/models/new-zoo/Phi-4-mini-instruct.Q4_K_M.gguf",
+  "file_gb": 2.49,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "phi3",
+  "lite_tools": false,
+  "status": "load_failed",
+  "timestamp": "2026-12-11 23:27:32",
+  "load_log_tail": "57.555 E cmn  common_init_: failed to create context with model '/home/walker/models/new-zoo/Phi-4-mini-instruct.Q4_K_M.gguf'\n0.05.457.567 E srv    load_model: failed to create_context with model '/home/walker/models/new-zoo/Phi-4-mini-instruct.Q4_K_M.gguf'\n0.05.457.609 I srv    operator(): operator(): cleaning up before exit...\n0.05.458.529 E srv  server_run_i: exiting due to model loading error\n"
+}

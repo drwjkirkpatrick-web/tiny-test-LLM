@@ -76,5 +76,22 @@ between models.
   `bridge_result.json`, `server.log`
 - `leaderboard.md` — generated final ranking
 
+## Known harness pitfalls (found and fixed during the sweep)
+
+- **Empty-prompt renders**: in llama-server v1.1.1, an explicit
+  `--chat-template <name>` combined with `--jinja` silently rendered a
+  3-4-token prompt for gemma/llama3/phi3 template names — the model never saw
+  the task and "generated from nothing". Fix: never pass `--chat-template`;
+  embedded GGUF templates render correctly for every arch tested. The driver
+  now flags any run whose total `prompt_n < 150` as `empty_prompt`.
+- **KV + weights OOM at load**: 2.5GB-weight models at ctx 24576 f16 KV can
+  fail deterministically (`NvMapMemAllocInternalTagged error 12`) — the 1GB
+  compute-buffer alloc doesn't fit alongside the gateway. Fix: clamp those to
+  ctx 12288 (recorded in `manifest.json` → `sizing_note`).
+- **GPU-settle**: servers launched back-to-back can stage into a
+  still-releasing GPU; the driver waits for MemAvailable to settle between
+  models.
+
 Bridge needs the `serena-bridge` venv (`~/.venvs/serena-bridge`) — mcp, httpx,
 pyyaml — plus Serena 2.x (`~/.local/bin/serena`) and llama.cpp v1.1.1-dev.
+

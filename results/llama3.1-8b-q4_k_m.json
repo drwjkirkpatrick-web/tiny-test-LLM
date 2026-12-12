@@ -1,0 +1,28 @@
+{
+  "model": "llama3.1-8b-q4_k_m",
+  "file": "/home/walker/models/llama-cpp-models/llama3.1-8b-q4_k_m.gguf",
+  "file_gb": 4.92,
+  "ctx": 2048,
+  "max_tokens": 1024,
+  "kv_mode": "q4_0",
+  "template": "-",
+  "lite_tools": true,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:25:55",
+  "bridge_elapsed": 68.4,
+  "turns": 2,
+  "tool_calls": 1,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 665,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 331.15,
+  "prompt_tokens": 1383,
+  "tok_s_gen": 11.54,
+  "gen_tokens": 665
+}

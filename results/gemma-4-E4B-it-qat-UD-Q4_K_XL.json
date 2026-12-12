@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-E4B-it-qat-UD-Q4_K_XL",
+  "file": "/home/walker/models/gemma-4-E4B-it-qat-UD-Q4_K_XL.gguf",
+  "file_gb": 4.22,
+  "ctx": 4096,
+  "max_tokens": 3072,
+  "kv_mode": "q4_0",
+  "template": "-",
+  "lite_tools": true,
+  "status": "ok",
+  "timestamp": "2026-12-11 20:35:19",
+  "bridge_elapsed": 979.6,
+  "turns": 10,
+  "tool_calls": 10,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 15446,
+  "score": 7.25,
+  "components": {
+    "compiles": 1.0,
+    "executes": 2.0,
+    "animates": 1.0,
+    "wrap_12h": 1.0,
+    "structure": 1.25,
+    "quality": 1.0
+  },
+  "grade_notes": [
+    "wrap run produced no parseable HH:MM:SS frames",
+    "hour marks detected in frame: 0"
+  ],
+  "tok_s_prompt": 776.69,
+  "prompt_tokens": 8960,
+  "tok_s_gen": 16.08,
+  "gen_tokens": 15446
+}

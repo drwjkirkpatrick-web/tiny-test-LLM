@@ -1,0 +1,36 @@
+{
+  "model": "hermes3-3b-q4",
+  "file": "/home/walker/models/new-zoo/hermes3-3b-q4.gguf",
+  "file_gb": 2.02,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "chatml",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:13:14",
+  "bridge_elapsed": 20.7,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 303,
+  "score": 1.9,
+  "components": {
+    "compiles": 1.0,
+    "executes": 0.0,
+    "animates": 0.0,
+    "wrap_12h": 0.0,
+    "structure": 0.5,
+    "quality": 0.4
+  },
+  "grade_notes": [
+    "only 0/3 invocations clean",
+    "TEST_NAME constant missing"
+  ],
+  "tok_s_prompt": 741.42,
+  "prompt_tokens": 777,
+  "tok_s_gen": 23.23,
+  "gen_tokens": 303
+}

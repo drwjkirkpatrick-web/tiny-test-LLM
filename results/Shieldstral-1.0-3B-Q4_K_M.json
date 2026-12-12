@@ -1,0 +1,28 @@
+{
+  "model": "Shieldstral-1.0-3B-Q4_K_M",
+  "file": "/home/walker/models/new-zoo/Shieldstral-1.0-3B-Q4_K_M.gguf",
+  "file_gb": 2.15,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 22:27:52",
+  "bridge_elapsed": 8.4,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 2,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 691.92,
+  "prompt_tokens": 813,
+  "tok_s_gen": 17.21,
+  "gen_tokens": 2
+}

@@ -1,0 +1,36 @@
+{
+  "model": "Qwen3-4B-Q4_K_M",
+  "file": "/home/walker/models/new-zoo/Qwen3-4B-Q4_K_M.gguf",
+  "file_gb": 2.5,
+  "ctx": 16384,
+  "max_tokens": 15360,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 22:06:51",
+  "bridge_elapsed": 592.1,
+  "turns": 2,
+  "tool_calls": 1,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 8219,
+  "score": 6.3,
+  "components": {
+    "compiles": 1.0,
+    "executes": 2.0,
+    "animates": 0.0,
+    "wrap_12h": 1.0,
+    "structure": 1.5,
+    "quality": 0.8
+  },
+  "grade_notes": [
+    "wrap run produced no parseable HH:MM:SS frames",
+    "hour marks detected in frame: 0"
+  ],
+  "tok_s_prompt": 568.39,
+  "prompt_tokens": 3795,
+  "tok_s_gen": 14.5,
+  "gen_tokens": 8219
+}

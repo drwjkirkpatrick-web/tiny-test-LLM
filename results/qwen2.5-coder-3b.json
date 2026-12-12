@@ -1,0 +1,36 @@
+{
+  "model": "qwen2.5-coder-3b",
+  "file": "/home/walker/models/bench-gguf/qwen2.5-coder-3b.gguf",
+  "file_gb": 1.93,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "chatml",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:59:43",
+  "bridge_elapsed": 32.1,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 567,
+  "score": 2.8,
+  "components": {
+    "compiles": 1.0,
+    "executes": 0.0,
+    "animates": 0.0,
+    "wrap_12h": 0.0,
+    "structure": 1.0,
+    "quality": 0.8
+  },
+  "grade_notes": [
+    "only 0/3 invocations clean",
+    "hour marks detected in frame: 0"
+  ],
+  "tok_s_prompt": 759.0,
+  "prompt_tokens": 800,
+  "tok_s_gen": 23.14,
+  "gen_tokens": 567
+}

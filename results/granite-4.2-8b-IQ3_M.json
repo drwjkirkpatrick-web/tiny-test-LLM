@@ -1,0 +1,28 @@
+{
+  "model": "granite-4.2-8b-IQ3_M",
+  "file": "/home/walker/models/new-zoo/granite-4.2-8b-IQ3_M.gguf",
+  "file_gb": 4.24,
+  "ctx": 2048,
+  "max_tokens": 1024,
+  "kv_mode": "q4_0",
+  "template": "-",
+  "lite_tools": true,
+  "status": "ok",
+  "timestamp": "2026-12-11 20:57:47",
+  "bridge_elapsed": 527.6,
+  "turns": 10,
+  "tool_calls": 5,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 4777,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 245.95,
+  "prompt_tokens": 1720,
+  "tok_s_gen": 9.28,
+  "gen_tokens": 4777
+}

@@ -1,0 +1,36 @@
+{
+  "model": "NeoHorse-1-4B-Q4_K_M",
+  "file": "/home/walker/models/new-zoo/NeoHorse-1-4B-Q4_K_M.gguf",
+  "file_gb": 2.71,
+  "ctx": 16384,
+  "max_tokens": 15360,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 21:45:33",
+  "bridge_elapsed": 191.0,
+  "turns": 3,
+  "tool_calls": 2,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 2760,
+  "score": 7.75,
+  "components": {
+    "compiles": 1.0,
+    "executes": 2.0,
+    "animates": 1.0,
+    "wrap_12h": 1.0,
+    "structure": 1.75,
+    "quality": 1.0
+  },
+  "grade_notes": [
+    "wrap run produced no parseable HH:MM:SS frames",
+    "hour marks detected in frame: 7"
+  ],
+  "tok_s_prompt": 425.39,
+  "prompt_tokens": 5526,
+  "tok_s_gen": 16.13,
+  "gen_tokens": 2760
+}

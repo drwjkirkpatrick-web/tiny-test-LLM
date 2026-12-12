@@ -1,0 +1,28 @@
+{
+  "model": "codegemma-2b",
+  "file": "/home/walker/models/bench-gguf/codegemma-2b.gguf",
+  "file_gb": 1.55,
+  "ctx": 24576,
+  "max_tokens": 23552,
+  "kv_mode": "f16",
+  "template": "-",
+  "lite_tools": false,
+  "status": "ok",
+  "timestamp": "2026-12-11 20:00:06",
+  "bridge_elapsed": 7.3,
+  "turns": 1,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": false,
+  "timed_out": false,
+  "completion_tokens": 15,
+  "score": 0.0,
+  "components": {},
+  "grade_notes": [
+    "no clock.py on disk"
+  ],
+  "tok_s_prompt": 1205.95,
+  "prompt_tokens": 881,
+  "tok_s_gen": 28.91,
+  "gen_tokens": 15
+}
