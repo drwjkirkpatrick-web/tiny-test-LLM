@@ -1,0 +1,32 @@
+TEST NAME: TTL-CLK-001
+
+Create an iterative Python 3 program named exactly `clock.py` that renders a
+12-hour circular analog clock in the terminal as ASCII art, using only the
+Python standard library.
+
+Requirements:
+1. Circular clock face: draw a circle (a ring of characters) with 12 hour
+   marks, with 12 at the top.
+2. Three hands - hour, minute, and second - drawn as radii of different
+   lengths from the center (hour shortest, second longest). Hands must point
+   at the correct angle for the displayed time using the standard 12-hour
+   convention: hour hand = 30*(h mod 12) + 0.5*m degrees, minute hand =
+   6*m + 0.1*s degrees, second hand = 6*s degrees.
+3. Iterative: an update loop that redraws one frame per simulated second
+   (clear the screen between frames, e.g. ANSI ESC[2J + ESC[H). The default
+   run must cover a full 12-hour cycle (12*60*60 = 43200 ticks) unless
+   stopped by the user.
+4. Command line (use argparse):
+   - `--time "HH:MM:SS"` optional start time (default: current local time)
+   - `--ticks N` render N frames then exit (default: 43200)
+5. Standard library only: argparse, math, time, datetime, os, sys, shutil are
+   fine. No third-party packages. Plain print() output - no curses.
+6. Begin the file with TEST_NAME = "TTL-CLK-001" and a short module
+   docstring. Keep it under 300 lines and organize it into functions
+   (for example: hand_angles, render_frame, main).
+
+You MAY use the available Serena tools to do this task (create_text_file to
+write the file, read_file to verify what you wrote, replace_content to fix
+problems, list_dir/search_for_pattern to inspect the project). Write the file
+to `clock.py` in the project root - do not just print the code. When the file
+is complete and verified, reply with a one-line summary.
