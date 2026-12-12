@@ -61,6 +61,27 @@ Hermes worker memcg), the Serena agent bridge runs (≤10 turns, wall-capped),
 in `metrics.jsonl`. Servers are killed and memory is allowed to settle
 between models.
 
+## Follow-on: the Serena + OpenUI coder stack (native MCP, no bridge venv)
+
+2026-12-12 — what this repo's harness taught us is now a standalone stack
+(**[drwjkirkpatrick-web/serena-openui-coder]**, setup directions in its README
+and `docs/setup.pdf`):
+
+- **llama-server hosts Serena natively** — `--mcp-servers-config` (Cursor-format
+  JSON, stdio) makes the server discover all 29 Serena tools at warmup and
+  execute model tool calls through `GET/POST /tools`. The client-side agent
+  loop is ~100 lines (`scripts/run_quality_test.py` in that repo); the previous
+  `agent_bridge.py` approach here (manual MCP session via `~/.venvs/serena-bridge`)
+  still works for allowlist-style sweeps, but the native route is the new default.
+- **OpenUI rides the same server** — `OPENAI_BASE_URL=http://127.0.0.1:8091/v1`
+  fills its model dropdown from llama-server; one llama-server feeds both the
+  visual UI generator (:7878) and the repo-editing coder loop.
+- Underway as of 2026-12-12: quality test `SOC-XMAS-001` — the E4B-QAT build at
+  ctx 8192 writes a complete 2D Christmas action game (`christmas_action.html`)
+  into the new repo's `workspace/xmas-test-001/` from a 2,387-character prompt,
+  graded by 10 programmatic components (HTML parse, canvas/rAF/keyboard,
+  enemy + collectible + mechanic markers, states, theme, `node --check`).
+
 ## Files
 
 - `prompt_clock.txt` — the verbatim task prompt (test name included)
@@ -103,6 +124,26 @@ full 10-turn Serena agentic run), lfm2.5-2.6b (6.3), Qwen3-4B (6.3).
 - **GPU-settle**: servers launched back-to-back can stage into a
   still-releasing GPU; the driver waits for MemAvailable to settle between
   models.
+- **Single-shot whole-game tool-call JSON truncation** (reproduced in the
+  native-MCP stack, 2026-12-12): at ctx 8192 with a 5,400-token turn budget,
+  gemma-4-E4B-QAT tried to write an entire game inside ONE
+  `create_text_file` arguments-string → hit `finish=length` mid-JSON →
+  llama-server `Failed to parse tool call arguments as JSON`
+  (`json.exception.parse_error.101`) → Serena created a 0-byte artifact, and
+  the FOLLOW-UP turn replayed the truncated 5,400-token message and overflowed
+  context → HTTP 500. Fix (and standing rule): build in stages — turn 1 writes
+  a small working skeleton with named markers (`/*__SECTION__*/`), every later
+  turn swaps exactly one marker with one `replace_content`; size per-turn
+  budgets so generated content + replay stay under ctx; the driver compacts
+  history when `prompt_tokens > 0.89 × ctx`. This is the staged-build protocol
+  already used by `lfm3-serena-html-test`; it is now the default in the
+  serena-openui-coder driver too.
+- **Native-MCP route gotchas** (llama-server tools API): `GET /tools` entries
+  are keyed `tool` (not `name`) with the OpenAI schema under
+  `definition.function`; tool names are server-prefixed (`serena_create_text_file`);
+  `POST /tools` takes `{"tool": ..., "params": {...}}` with MCP arg names
+  (`relative_path`/`content`, not `file_path`/`text`). Filtering on the wrong
+  key silently sends no tools and the model improvises dead tool-call text.
 
 Bridge needs the `serena-bridge` venv (`~/.venvs/serena-bridge`) — mcp, httpx,
 pyyaml — plus Serena 2.x (`~/.local/bin/serena`) and llama.cpp v1.1.1-dev.
