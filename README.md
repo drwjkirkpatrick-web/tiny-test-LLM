@@ -76,6 +76,15 @@ between models.
   `bridge_result.json`, `server.log`
 - `leaderboard.md` — generated final ranking
 
+## Results (2026-12-12 sweep)
+
+All **56/56** working zoo models completed the task — full ranking in
+[`leaderboard.md`](leaderboard.md), raw data in `results/` + `metrics.jsonl`.
+Mean score 1.77/10: this task (a correct, animated 3-hand 12-hour clock via a
+cramped-context agent loop) is hard for small models. Top 5: NeoHorse-1-4B
+(7.75), smallthinker-3b (7.55 @ 23 t/s), gemma-4-E4B-qat-UD (7.25 — the only
+full 10-turn Serena agentic run), lfm2.5-2.6b (6.3), Qwen3-4B (6.3).
+
 ## Known harness pitfalls (found and fixed during the sweep)
 
 - **Empty-prompt renders**: in llama-server v1.1.1, an explicit

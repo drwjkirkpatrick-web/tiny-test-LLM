@@ -8,31 +8,31 @@
   "template": "gemma",
   "lite_tools": false,
   "status": "ok",
-  "timestamp": "2026-12-11 20:53:24",
-  "bridge_elapsed": 19.4,
+  "timestamp": "2026-12-11 23:30:36",
+  "bridge_elapsed": 13.7,
   "turns": 1,
   "tool_calls": 0,
   "tools_supported": true,
   "salvaged": true,
   "timed_out": false,
-  "completion_tokens": 490,
-  "score": 4.4,
+  "completion_tokens": 232,
+  "score": 1.8,
   "components": {
     "compiles": 1.0,
-    "executes": 2.0,
+    "executes": 0.0,
     "animates": 0.0,
-    "wrap_12h": 1.0,
+    "wrap_12h": 0.0,
     "structure": 0.0,
-    "quality": 0.4
+    "quality": 0.8
   },
   "grade_notes": [
-    "wrap run produced no parseable HH:MM:SS frames",
+    "only 0/3 invocations clean",
     "TEST_NAME constant missing",
-    "hand names found: 0/3",
-    "hour marks detected in frame: 0"
+    "hand names found: 0/3"
   ],
-  "tok_s_prompt": 37.01,
-  "prompt_tokens": 3,
-  "tok_s_gen": 36.67,
-  "gen_tokens": 490
+  "tok_s_prompt": 1102.42,
+  "prompt_tokens": 526,
+  "tok_s_gen": 37.04,
+  "gen_tokens": 232,
+  "tps_source": "api_timings"
 }

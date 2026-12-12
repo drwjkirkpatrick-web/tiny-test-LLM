@@ -21,8 +21,9 @@
   "grade_notes": [
     "no clock.py on disk"
   ],
-  "tok_s_prompt": 1280.36,
+  "tok_s_prompt": 1280.38,
   "prompt_tokens": 825,
   "tok_s_gen": 32.25,
-  "gen_tokens": 23752
+  "gen_tokens": 23752,
+  "tps_source": "api_timings"
 }

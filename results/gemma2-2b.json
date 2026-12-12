@@ -8,21 +8,29 @@
   "template": "gemma",
   "lite_tools": false,
   "status": "ok",
-  "timestamp": "2026-12-11 20:52:29",
-  "bridge_elapsed": 10.9,
+  "timestamp": "2026-12-11 23:29:33",
+  "bridge_elapsed": 18.6,
   "turns": 1,
   "tool_calls": 0,
   "tools_supported": true,
-  "salvaged": false,
+  "salvaged": true,
   "timed_out": false,
-  "completion_tokens": 117,
-  "score": 0.0,
-  "components": {},
+  "completion_tokens": 256,
+  "score": 2.8,
+  "components": {
+    "compiles": 1.0,
+    "executes": 0.0,
+    "animates": 0.0,
+    "wrap_12h": 0.0,
+    "structure": 1.0,
+    "quality": 0.8
+  },
   "grade_notes": [
-    "no clock.py on disk"
+    "only 0/3 invocations clean"
   ],
-  "tok_s_prompt": 32.85,
-  "prompt_tokens": 3,
-  "tok_s_gen": 24.32,
-  "gen_tokens": 117
+  "tok_s_prompt": 826.38,
+  "prompt_tokens": 850,
+  "tok_s_gen": 24.57,
+  "gen_tokens": 256,
+  "tps_source": "api_timings"
 }

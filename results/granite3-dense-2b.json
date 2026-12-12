@@ -20,5 +20,6 @@
   "components": {},
   "grade_notes": [
     "no clock.py on disk"
-  ]
+  ],
+  "tps_source": "server_log"
 }

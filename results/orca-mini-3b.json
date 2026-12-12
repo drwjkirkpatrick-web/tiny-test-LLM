@@ -22,5 +22,8 @@
     "no clock.py on disk"
   ],
   "tok_s_prompt": 142.34,
-  "prompt_tokens": 961
+  "prompt_tokens": 961,
+  "tok_s_gen": 1000000.0,
+  "gen_tokens": 1,
+  "tps_source": "api_timings"
 }

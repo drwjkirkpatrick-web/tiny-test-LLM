@@ -32,5 +32,6 @@
   "tok_s_prompt": 488.83,
   "prompt_tokens": 4845,
   "tok_s_gen": 15.75,
-  "gen_tokens": 13821
+  "gen_tokens": 13821,
+  "tps_source": "server_log"
 }

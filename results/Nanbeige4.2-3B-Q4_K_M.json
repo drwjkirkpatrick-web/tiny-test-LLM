@@ -2,12 +2,35 @@
   "model": "Nanbeige4.2-3B-Q4_K_M",
   "file": "/home/walker/models/new-zoo/Nanbeige4.2-3B-Q4_K_M.gguf",
   "file_gb": 2.57,
-  "ctx": 24576,
-  "max_tokens": 23552,
+  "ctx": 12288,
+  "max_tokens": 11264,
   "kv_mode": "f16",
   "template": "-",
   "lite_tools": false,
-  "status": "load_failed",
-  "timestamp": "2026-12-11 23:26:47",
-  "load_log_tail": "uf'\n0.04.244.637 E cmn  common_init_: failed to create context with model '/home/walker/models/new-zoo/Nanbeige4.2-3B-Q4_K_M.gguf'\n0.04.244.647 E srv    load_model: failed to create_context with model '/home/walker/models/new-zoo/Nanbeige4.2-3B-Q4_K_M.gguf'\n0.04.244.688 I srv    operator(): operator(): cleaning up before exit...\n0.04.245.306 E srv  server_run_i: exiting due to model loading error\n"
+  "status": "ok",
+  "timestamp": "2026-12-12 00:17:06",
+  "bridge_elapsed": 827.4,
+  "turns": 2,
+  "tool_calls": 0,
+  "tools_supported": true,
+  "salvaged": true,
+  "timed_out": false,
+  "completion_tokens": 8230,
+  "score": 2.65,
+  "components": {
+    "compiles": 1.0,
+    "executes": 0.0,
+    "animates": 0.0,
+    "wrap_12h": 0.0,
+    "structure": 1.25,
+    "quality": 0.4
+  },
+  "grade_notes": [
+    "only 0/3 invocations clean"
+  ],
+  "tok_s_prompt": 318.59,
+  "prompt_tokens": 4058,
+  "tok_s_gen": 10.32,
+  "gen_tokens": 8230,
+  "tps_source": "api_timings"
 }

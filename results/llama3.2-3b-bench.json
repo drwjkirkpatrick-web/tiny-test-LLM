@@ -8,23 +8,24 @@
   "template": "llama3",
   "lite_tools": false,
   "status": "ok",
-  "timestamp": "2026-12-11 21:27:51",
-  "bridge_elapsed": 33.4,
-  "turns": 1,
-  "tool_calls": 0,
+  "timestamp": "2026-12-11 23:54:51",
+  "bridge_elapsed": 1286.6,
+  "turns": 7,
+  "tool_calls": 6,
   "tools_supported": true,
-  "salvaged": true,
-  "timed_out": false,
-  "completion_tokens": 622,
+  "salvaged": false,
+  "timed_out": true,
+  "completion_tokens": 21473,
   "score": 0.0,
   "components": {
     "compiles": 0.0
   },
   "grade_notes": [
-    "compile failed:   File \"/home/walker/projects/tiny-test-LLM/runs/llama3.2-3b-bench/clock.py\", line 3\n    When committing changes to this repository, please follow these guidelines:\n         ^^^^^^^^^^\nSyntaxError: in"
+    "compile failed:   File \"/home/walker/projects/tiny-test-LLM/runs/llama3.2-3b-bench/clock.py\", line 16\n    os.system(\\\"\\x1b[2J\\x1b[H\\\")\n               ^\nSyntaxError: unexpected character after line continuation charac"
   ],
-  "tok_s_prompt": 38.52,
-  "prompt_tokens": 4,
-  "tok_s_gen": 23.25,
-  "gen_tokens": 622
+  "tok_s_prompt": 708.92,
+  "prompt_tokens": 5976,
+  "tok_s_gen": 16.91,
+  "gen_tokens": 21473,
+  "tps_source": "api_timings"
 }

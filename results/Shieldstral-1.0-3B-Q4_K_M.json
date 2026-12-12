@@ -23,6 +23,7 @@
   ],
   "tok_s_prompt": 691.92,
   "prompt_tokens": 813,
-  "tok_s_gen": 17.21,
-  "gen_tokens": 2
+  "tok_s_gen": 34.42,
+  "gen_tokens": 2,
+  "tps_source": "api_timings"
 }

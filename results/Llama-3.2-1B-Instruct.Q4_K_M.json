@@ -8,21 +8,31 @@
   "template": "llama3",
   "lite_tools": false,
   "status": "ok",
-  "timestamp": "2026-12-11 21:23:49",
-  "bridge_elapsed": 8.8,
-  "turns": 1,
-  "tool_calls": 0,
+  "timestamp": "2026-12-11 23:31:34",
+  "bridge_elapsed": 12.2,
+  "turns": 3,
+  "tool_calls": 2,
   "tools_supported": true,
   "salvaged": false,
   "timed_out": false,
-  "completion_tokens": 112,
-  "score": 0.0,
-  "components": {},
+  "completion_tokens": 110,
+  "score": 1.4,
+  "components": {
+    "compiles": 1.0,
+    "executes": 0.0,
+    "animates": 0.0,
+    "wrap_12h": 0.0,
+    "structure": 0.0,
+    "quality": 0.4
+  },
   "grade_notes": [
-    "no clock.py on disk"
+    "only 0/3 invocations clean",
+    "TEST_NAME constant missing",
+    "hand names found: 0/3"
   ],
-  "tok_s_prompt": 59.95,
-  "prompt_tokens": 4,
-  "tok_s_gen": 43.61,
-  "gen_tokens": 112
+  "tok_s_prompt": 1892.17,
+  "prompt_tokens": 4338,
+  "tok_s_gen": 44.18,
+  "gen_tokens": 110,
+  "tps_source": "api_timings"
 }
